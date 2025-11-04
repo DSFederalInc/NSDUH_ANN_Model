@@ -69,7 +69,7 @@ class CNN1D(nn.Module):
         self.dropout = nn.Dropout(0.3)
         self._fc1_input_dim = None
         self.fc1 = None
-        self.fc2 = nn.Linear(64, 1)  # 輸出層（不加 sigmoid）
+        self.fc2 = nn.Linear(64, 1) 
 
     def forward(self, x):
         x = self.relu(self.bn1(self.conv1(x)))
